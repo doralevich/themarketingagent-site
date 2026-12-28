@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "Brand voice, whether it publishes on its own, replying to comments, claims and compliance rules, tool compatibility, setup time and cost.",
+    "Brand voice, whether it publishes on its own, replying to comments, claims and compliance rules, and which tools it works with.",
   path: "/faq",
   keywords: [
     "marketing AI FAQ",
-    "marketing AI cost",
     "marketing tool AI compatibility",
-    "AI agent setup time",
   ],
 });
 

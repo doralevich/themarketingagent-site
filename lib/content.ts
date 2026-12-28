@@ -142,8 +142,4 @@ export const FAQS = [
     q: "Does it replace a marketer?",
     a: "It replaces the production half: drafting, repurposing, variations and the calendar. Strategy, taste and knowing which idea is worth publishing stay with a person. Most teams find the same marketer ships several times as much.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your channels, your publishing volume and your compliance rules. Book a discovery call and we will scope it with you.",
-  },
 ];
