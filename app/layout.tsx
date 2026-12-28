@@ -31,7 +31,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI marketing production for founders, solo marketers, in-house teams and agencies. Newsletters, social posts, blog and landing page copy, ad variations, content calendars, repurposing and competitor research, in your brand voice.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
