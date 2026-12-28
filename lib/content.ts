@@ -45,10 +45,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It the Brand",
-    body: "Who you are talking to and what they already believe, how the brand sounds, and the words and claims it keeps away from. Then the practical rules: which channels matter, who approves, and whether it may publish at all. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "Who you are talking to and what they already believe, how the brand sounds, and the words and claims it keeps away from. Then the practical rules: which channels matter, who approves, and whether it may publish at all. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -136,7 +136,7 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your audience, what they already believe, your brand voice, your banned words, your channels and your approval flow. Your agent is built from it and running as soon as you connect your channels. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your audience, what they already believe, your brand voice, your banned words, your channels and your approval flow. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Does it replace a marketer?",
@@ -144,6 +144,6 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your channels, your publishing volume and your compliance rules, book a consultation and we will give you a number.",
+    a: "It depends on your channels, your publishing volume and your compliance rules. Book a discovery call and we will scope it with you.",
   },
 ];

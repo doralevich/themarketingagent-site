@@ -2,7 +2,7 @@ import Link from "next/link";
 import Nav from "./components/Nav";
 import { Footer } from "./components/Footer";
 import { Label } from "./components/PageHero";
-import { CtaPair, ClosingCta } from "./components/Cta";
+import { BookCall, ClosingCta } from "./components/Cta";
 import { Hero } from "./components/Hero";
 import { FAQ } from "./components/FAQ";
 import { CAPABILITIES, PROCESS, TESTIMONIALS, FAQS } from "@/lib/content";
@@ -93,7 +93,7 @@ export default function Home() {
             <div className="text-center mb-12">
               <Label on="dark">The Process</Label>
               <h2 className="text-3xl md:text-4xl font-bold text-white leading-tight">
-                Running in Fifteen Minutes. Better Every Week.
+                Built Around Your Brand. Better Every Week.
               </h2>
             </div>
             <div className="grid md:grid-cols-3 gap-8">
@@ -194,14 +194,13 @@ export default function Home() {
               Built for People Who Need More Than a Content Generator
             </h2>
             <p className="text-lg text-gray-300 mb-10 leading-relaxed max-w-3xl mx-auto">
-              Two ways to start. Build your agent yourself in about fifteen minutes, or have us scope
-              and configure it around your brand on a call.
+              It starts with a call. We learn your brand and how your team works, then scope and
+              configure your agent around both.
             </p>
-            <CtaPair size="lg" on="dark" />
+            <BookCall size="lg" on="dark" />
             <p className="text-sm text-gray-400 mt-6">
-              Custom deployments are scoped to your channels, your publishing volume, your compliance
-              rules and how much you want the agent to own, and priced during your
-              consultation.
+              Every agent is scoped to your channels, your publishing volume, your compliance rules
+              and how much you want the agent to own.
             </p>
           </div>
         </section>
