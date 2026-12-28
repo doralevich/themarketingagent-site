@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // this page governs the product.
 //
 // The boundary section here is about PUBLISHED CLAIMS, because that is what this product can // actually get a customer into trouble with. Copy that goes out under a brand's name is // advertising, and advertising is regulated: a results claim without a source, a customer named // without permission, an endorsement that reads as unpaid when it is not. Those land on the // customer as the advertiser, not on us as the toolmaker. // // So this section says the customer is the publisher, that the claims rules they set at setup are // the ones the agent follows, and that reviewing what goes out is theirs. That mirrors the // product: lib/marketingIntake.ts asks for the claims and compliance rules directly, makes the // publishing authority an explicit choice with "draft only" offered first, and gives community // replies their own rules because they are published the moment they are written. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -98,7 +98,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
